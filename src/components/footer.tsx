@@ -5,7 +5,7 @@ import React from 'react'
 const Footer = () => {
 	return (
 		<footer className='text-gray-600 body-font'>
-			<div className='container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col'>
+			<div className='container px-5 my-8 mx-auto flex items-center sm:flex-row flex-col'>
 				<Link href={'/'}>
 					<Image src={'/logo.svg'} alt={'logo'} width={150} height={40} />
 				</Link>

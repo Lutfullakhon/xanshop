@@ -23,9 +23,11 @@ export default function RootLayout({
 }>) {
 	return (
 		<html lang='en'>
-			<body className={`${montserrat.className}antialiased`}>
+			<body
+				className={`${montserrat.className} antialiased min-h-screen flex flex-col`}
+			>
 				<Navbar />
-				{children}
+				<main className='flex-grow'>{children}</main>
 				<ToastContainer position='top-right' autoClose={3000} />
 				<Footer />
 			</body>
